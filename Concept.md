@@ -36,12 +36,12 @@ The current structure of the configuration file currently consists only of the r
 
 ## Code repository
 
-The code repository is just cloned from GitHub via HTTPS and updated via Pull.
+The code repository is just cloned from GitHub via HTTPS and updated via Fetch since we use a bare repository.
 
 ## Wiki
 
-The wiki is cloned as a git repository from GitHub via HTTPS and updated via Pull.
+The wiki is cloned as a git repository from GitHub via HTTPS and updated via Fetch since we use a bare repository.
 
 ## Meta
 
-The meta data (such as issues and comments) is fetched from the GitHub API. It is stored as files in a git repository and updated via commits.
+The meta data (such as issues and comments) is fetched from the GitHub API. It is stored as files in a git repository and updated via commits. These updates are made by cloning it locally and pushing back. We only want to store a bare repository on disk.
