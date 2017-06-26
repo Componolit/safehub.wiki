@@ -5,7 +5,8 @@
 
 # Filesystem structure
 
-The data files are either directly below the home (if run as system user, most probably home is under `/var/lib/`) or in `.safehub` if run as user (if the users home is under `/home`).
+The data files are either directly below the home or in `.safehub` if run as user. To check if it is run as a system user or not `/etc/login.defs` is used.
+
 ```
 ~/<gh-user>/<gh-repo>/[code.git|wiki.git|meta.git]
 ```
