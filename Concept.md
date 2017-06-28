@@ -1,7 +1,6 @@
 # Dependencies
 
  - [PyGithub](https://github.com/PyGithub/PyGithub)
- - [pygit2](http://www.pygit2.org/)
 
 # Filesystem structure
 
